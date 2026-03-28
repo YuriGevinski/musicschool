@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição</title>
+    <link rel="icon" href="imagens/logo.png">
+</head>
+
+<body>
+    <table cellspacing="10" cellpadding="10">
+
+        <thead>
+            <tr>
+                <th>
+                    <a href="index.html">
+                        <img src="imagens/logo.png" alt="Music School" id="logo" width="60" height="60">
+                    </a>
+                </th>
+                <th>
+                    <a href="index.html">Início</a>
+                </th>
+                <th>
+                    <a href="inscricao.html">Inscrição</a>
+                </th>
+                <th>
+                    <a href="horarios.html">Horários</a>
+                </th>
+                <th>
+                    <a href="contato.html">Contato</a>
+                </th>
+            </tr>
+        </thead>
+
+    </table>
+
+    <h1>Formulário de Inscrição</h1>
+    <form action="https://ifrs.edu.br/cadastro.php" method="get">
+        <label for="nome">Nome completo:</label>
+        <br>
+        <input type="text" name="nome" id="nome" placeholder="Seu Nome" required>
+
+        <br><br>
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" name="email" id="email" placeholder="Seu Email" required>
+
+        <br><br>
+        <label for="nasciemnto">Data de Nascimento:</label>
+        <br>
+        <input type="date" name="nasciemnto" id="nasciemnto" required>
+
+        <br><br>
+        <label for="curso">Curso Desejado:</label>
+        <br>
+        <select name="" id="curso">
+            <option value="violao">Violão</option>
+            <option value="piano">Piano</option>
+            <option value="bateria">Bateria</option>
+        </select>
+
+        <br><br>
+        <label for="horario">Horário Preferido:</label>
+        <br>
+        <input type="radio" name="horario" id="manha" value="M">
+        <label for="horario">Manhã</label>
+        <input type="radio" name="horario" id="tarde" value="T">
+        <label for="horario">Tarde</label>
+        <input type="radio" name="horario" id="noite" value="N">
+        <label for="horario">Noite</label>
+
+        <br><br>
+        <input type="submit">
+        <input type="reset">
+
+    </form>
+</body>
+
+</html>
